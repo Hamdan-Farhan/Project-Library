@@ -1,0 +1,4 @@
+G:\Visual Studio 2022\LM\LM\x64\Debug\LM.vcxproj.AssemblyReference.cache
+G:\Visual Studio 2022\LM\LM\x64\Debug\LM.MyForm.resources
+G:\Visual Studio 2022\LM\LM\x64\Debug\LM.vcxproj.GenerateResource.cache
+G:\Visual Studio 2022\LM\LM\x64\Debug\LM.MyForm1.resources
